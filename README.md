@@ -21,7 +21,7 @@ flowchart LR
 | --- | --- | --- |
 | Quitéria Gouveia | Brand, content platform, lead capture and back-office workflow | [FGSS case collection](https://fgss.io/work) |
 | Thelma Nascimento | Authority platform connecting books, mentorship, content and lead operations | [FGSS case collection](https://fgss.io/work) |
-| Método CMS | Guided journey, assessment, lead integration and WhatsApp handoff | [Live product](https://metodo-cms.vercel.app) · [Repository](https://github.com/fbgouveia/Metodo-CMS) |
+| Método CMS | Guided journey, assessment, lead integration and WhatsApp handoff | [Live product](https://metodo-cms.vercel.app) |
 
 ## Felipe's role
 
